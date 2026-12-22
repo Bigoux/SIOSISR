@@ -12,6 +12,7 @@ Je suis étudiant en **BTS SIO option SISR** (Solutions d’Infrastructure, Syst
 | **HAProxy** | Répartition de charge et haute disponibilité |
 | **Zabbix** | Supervision des serveurs, des services et du réseau |
 | **pfSense** | Pare-feu, routage et sécurisation du réseau |
+| **Docker** | Mise en place de container, minimisation de linstallation |
 | **OpenVPN** | Accès distant sécurisé par VPN |
 
 ## 💻 Technologies
