@@ -1,0 +1,25 @@
+# 👋 Bienvenue sur mon GitHub !
+
+Je suis étudiant en **BTS SIO option SISR** (Solutions d’Infrastructure, Systèmes et Réseaux). Je partage ici mes principaux travaux autour de l’administration système, des réseaux et de la sécurité.
+
+## 🛠️ Mes principaux travaux
+
+| Projet | Description |
+|---|---|
+| **DFS & GPO** | Espace de noms DFS et déploiement de paramètres par stratégies de groupe |
+| **DFS & DFSR** | Réplication de fichiers entre serveurs pour assurer leur disponibilité |
+| **FOG** | Déploiement d’images système à travers le réseau |
+| **HAProxy** | Répartition de charge et haute disponibilité |
+| **Zabbix** | Supervision des serveurs, des services et du réseau |
+| **pfSense** | Pare-feu, routage et sécurisation du réseau |
+| **OpenVPN** | Accès distant sécurisé par VPN |
+
+## 💻 Technologies
+
+`Windows Server` `Active Directory` `DFS` `GPO` `FOG` `HAProxy` `Zabbix` `pfSense` `OpenVPN`
+
+## 🎯 Mon objectif
+
+Continuer à progresser en administration des systèmes et des réseaux, et documenter mes réalisations au fil de ma formation.
+
+Merci pour votre visite, et bonne découverte ! 🚀
